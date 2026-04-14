@@ -85,6 +85,92 @@ namespace LINQ
 
 			#endregion
 
+
+			#region Q11 to END
+
+			//11.
+			//var minPrice = ProductList.Min(p => p.UnitPrice);
+			//var maxPrice = ProductList.Max(p => p.UnitPrice);
+			//Console.WriteLine($"Min Price: {minPrice}, Max Price: {maxPrice}");
+
+
+
+
+
+			//12.
+			//var result = ProductList.Select(p => p.Category).Distinct();
+
+
+
+
+			//13.
+			//int[] setA = { 1, 3, 5, 7, 9, 11, 13 };
+			//int[] setB = { 3, 6, 9, 12, 15, 13 };
+			//var result = setA.Except(setB);
+
+
+
+
+			//14.
+			//string[] list1 = { "Germany", "France", "UK", "Spain" };
+			//string[] list2 = { "france", "SPAIN", "Italy" };
+			//var result = list1.Except(list2, StringComparer.OrdinalIgnoreCase);
+
+
+
+			//15.
+
+			//var result = ProductList.ToDictionary(p => p.ProductID);
+			//Console.WriteLine(result[8]);
+
+
+
+			//16.
+			//var result = ProductList.First(p => p.UnitPrice > 50);
+			//Console.WriteLine(result);
+
+
+			//17.
+
+			//var result = ProductList.FirstOrDefault(p => p.UnitPrice > 500);
+			//Console.WriteLine(result);
+
+
+
+
+			//18.
+			//var result = Enumerable.Range(1, 12).Select(n => $"{n} x 7 = {n * 7}");
+
+
+			//19.
+
+			//var result = Enumerable.Range(1, 30).Where(n => n % 2 == 0);
+
+
+
+			//20.
+
+			//var result = ProductList.Select(p=>p.ProductName).Take(3)
+			//	.Concat(CustomerList.Select(c => c.CompanyName).Take(3));
+
+
+
+
+
+
+
+			//21. 
+
+			//var result = ProductList.Zip(CustomerList, (p, c) => $"{p.ProductName} sold to {c.CompanyName}"); 
+
+
+
+
+
+
+
+			#endregion
+
 			//foreach (var item in result)
 			//{
 			//	Console.WriteLine(item);
